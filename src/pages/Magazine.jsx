@@ -58,7 +58,7 @@ export default function Magazine() {
                 className="text-center py-24 px-4 sm:px-8 lg:px-16"
             >
                 <h1 className="text-4xl sm:text-5xl font-bold text-black mb-6">
-                    College Magazines & Journals
+                   Department Magazines & Journals
                 </h1>
                 <p className="text-gray-600 max-w-3xl mx-auto text-lg">
                     Explore the wide range of print and digital journals, magazines, and e-resources available to students and faculty.
