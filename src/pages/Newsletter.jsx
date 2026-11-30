@@ -52,7 +52,7 @@ export default function Newsletter() {
                 className="text-center py-24 px-4 sm:px-8 lg:px-16"
             >
                 <h1 className="text-4xl sm:text-5xl font-bold text-black mb-6">
-                    College Newsletter
+                    Department Newsletter
                 </h1>
                 <p className="text-gray-600 max-w-3xl mx-auto text-lg">
                     Stay connected with the latest news, updates, and achievements from CVR College. Our newsletters keep students, faculty, and alumni informed about everything happening on campus.
