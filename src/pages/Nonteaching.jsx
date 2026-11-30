@@ -102,10 +102,6 @@ const nonTeachingStaffData = [
         image: keerthana,
       },
 
-
-
-
-
     ],
   },
   {
@@ -120,7 +116,7 @@ const nonTeachingStaffData = [
         email: "g.yamuna@cvr.ac.in",
         image: Yamuna,
       },
-      {
+/*      {
         code: "CVRADM229",
         name: "P.Sandya",
         designation: "DTP Operator",
@@ -129,7 +125,7 @@ const nonTeachingStaffData = [
         email: "sandhya.p@cvr.ac.in",
         image: P.Sandya,
       }
-
+*/
 
     ],
   },
