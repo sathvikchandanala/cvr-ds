@@ -120,16 +120,16 @@ const nonTeachingStaffData = [
         email: "g.yamuna@cvr.ac.in",
         image: Yamuna,
       },
-     /* {
+      {
         code: "CVRADM229",
-        name: "S. Ramesh",
+        name: "P.Sandya",
         designation: "DTP Operator",
         mobile: "9963692405",
-        joined: "02.12.2024",
-        email: "rameshsoma.kumar@cvr.ac.in",
-        image: Ramesh,
-      },
-*/
+        joined: "03.08.2026",
+        email: "sandhya.p@cvr.ac.in",
+        image: P.Sandya,
+      }
+
 
     ],
   },
