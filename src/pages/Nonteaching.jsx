@@ -125,8 +125,8 @@ const nonTeachingStaffData = [
         mobile: "8008469345",
         joined: "03.08.2026",
         email: "sandyareddy78@cvr.ac.in",
-        image: Sandya,
-      },
+        image: Sandhya,
+      }
     ],
   },
 ];
