@@ -15,6 +15,8 @@ import Ashwini from "../assets/Ashwini.jpeg";
 import Anand from "../assets/Anand.jpeg";
 //import Srikanth from "../assets/Srikanth.jpg";
 import Yamuna from "../assets/Yamuna.jpeg";
+import Sandhya from "../assets/Sandhya.jpeg";
+
 
 import keerthana from "../assets/keerthana.png";
 
@@ -116,17 +118,15 @@ const nonTeachingStaffData = [
         email: "g.yamuna@cvr.ac.in",
         image: Yamuna,
       },
-/*      {
-        code: "CVRADM229",
+  {
+        code: "CVRADM230",
         name: "P.Sandya",
         designation: "DTP Operator",
-        mobile: "9963692405",
+        mobile: "8008469345",
         joined: "03.08.2026",
-        email: "sandhya.p@cvr.ac.in",
-        image: P.Sandya,
+        email: "sandyareddy78@cvr.ac.in",
+        image: Sandya,
       }
-*/
-
     ],
   },
 ];
