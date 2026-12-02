@@ -27,7 +27,7 @@ import Newsletter from "./pages/Newsletter";
 
 function App() {
   return (
-    <Router basename={import.meta.env.BASE_URL}>
+    <Router>
       <ScrollToTop />
       <Routes>
         <Route path="/" element={<HomePage />} />
@@ -52,8 +52,8 @@ function App() {
         <Route path="/contact" element={<Contact />} />
         <Route path="/student-corner/placements" element={<Placement />} />
         <Route path="/publications/Magazines" element={<Magazine />} />
-        <Route path="/publications/newsletter" element={<Newsletter />} />
         <Route path="*" element={<NotFound />} />
+        <Route path="/publications/newsletter" element={<Newsletter />} />
       </Routes>
     </Router>
   )
