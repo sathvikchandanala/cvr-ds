@@ -9,23 +9,14 @@ import logo from "../assets/cvr-logo.png";
 
 const navItems = [
   { name: "Home", path: "/" },
- /* {
+{
     name: "Academics",
     subItems: [
       { name: "Objectives", path: "/academics/objectives" },
       { name: "Academic Calendar", path: "/academics/calendar" },
-*/
-
-{
-  name: "Academics",
-  subItems: [
-    { name: "Objectives", path: "/academics/objectives" },
-    { name: "Academic Calendar", path: "/academics/calendar" },
-    { name: "Syllabus Books", path: "/academics/syllabus" },
+   { name: "Syllabus Books", path: "/academics/syllabus" },
     { name: "Time Tables", path: "/academics/timetables" },
-  ],
-},
-
+ 
 
     ],
   },
