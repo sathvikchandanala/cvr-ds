@@ -4,16 +4,9 @@ import Nav from "../../pages/Nav";
 import Footer from "../../pages/Footer";
 import { Card, CardContent, CardHeader } from "../ui/card";
 import { Separator } from "../ui/separator";
-import {
-  Dialog,
-  DialogContent,
-  DialogHeader,
-  DialogTitle,
-  DialogTrigger,
-} from "../ui/dialog";
 
 const getPdfUrl = (file) =>
-  `${import.meta.env.BASE_URL}pdfs/${encodeURIComponent(file).replace(/%2F/g, "/")}`;
+  `${import.meta.env.BASE_URL}pdfs/${encodeURIComponent(file).replace(/%2F/g, "/")}#toolbar=0&navpanes=0&statusbar=0`;
 
 export default function YearWiseAcademicDocuments({
   title,
@@ -64,45 +57,32 @@ export default function YearWiseAcademicDocuments({
                 <CardContent className="space-y-3 pt-5">
                   {year.documents?.length ? (
                     year.documents.map((doc) => (
-                      <Dialog key={doc.file}>
-                        <DialogTrigger asChild>
-                          <button
-                            type="button"
-                            className="flex w-full items-center justify-between gap-3 rounded-lg border bg-white p-3 text-left transition hover:border-blue-400 hover:bg-blue-50"
-                          >
-                            <span className="flex min-w-0 items-center gap-3">
-                              <FileText className="h-5 w-5 shrink-0 text-red-600" />
-                              <span className="min-w-0">
-                                <span className="block font-medium text-gray-800">
-                                  {doc.title}
-                                </span>
-                                {doc.subtitle && (
-                                  <span className="block text-xs text-gray-500">
-                                    {doc.subtitle}
-                                  </span>
-                                )}
-                              </span>
+                      <a
+                        key={doc.file}
+                        href={getPdfUrl(doc.file)}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        aria-label={`View ${doc.title} in a new tab`}
+                        className="flex w-full items-center justify-between gap-3 rounded-lg border bg-white p-3 text-left transition hover:border-blue-400 hover:bg-blue-50"
+                      >
+                        <span className="flex min-w-0 items-center gap-3">
+                          <FileText className="h-5 w-5 shrink-0 text-red-600" />
+                          <span className="min-w-0">
+                            <span className="block font-medium text-gray-800">
+                              {doc.title}
                             </span>
-                            <Eye className="h-5 w-5 shrink-0 text-blue-700" />
-                          </button>
-                        </DialogTrigger>
-                        <DialogContent className="h-[90vh] max-w-5xl">
-                          <DialogHeader>
-                            <DialogTitle>
-                              {doc.title} – {year.title}
-                            </DialogTitle>
-                          </DialogHeader>
-                          <iframe
-                            title={`${doc.title} PDF preview`}
-                            src={`${getPdfUrl(doc.file)}#toolbar=0&navpanes=0`}
-                            className="h-full min-h-0 w-full rounded-md border"
-                          />
-                          <p className="text-xs text-gray-500">
-                            PDF preview. Browser-level saving or printing may still
-                            be available depending on the browser.
-                          </p>
-                        </DialogContent>
-                      </Dialog>
+                            {doc.subtitle && (
+                              <span className="block text-xs text-gray-500">
+                                {doc.subtitle}
+                              </span>
+                            )}
+                          </span>
+                        </span>
+                        <span className="inline-flex shrink-0 items-center gap-1 rounded-md bg-blue-700 px-3 py-2 text-sm font-medium text-white">
+                          <Eye className="h-4 w-4" />
+                          View
+                        </span>
+                      </a>
                     ))
                   ) : (
                     <div className="flex items-start gap-2 rounded-lg bg-amber-50 p-4 text-sm text-amber-800">
@@ -132,4 +112,3 @@ export default function YearWiseAcademicDocuments({
     </>
   );
 }
-
