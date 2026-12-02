@@ -23,6 +23,11 @@ import Placement from "./pages/Placements";
 import Magazine from "./pages/Magazine";
 import Newsletter from "./pages/Newsletter";
 
+import Syllabus from "./pages/Syllabus";
+import TimeTables from "./pages/TimeTables";
+
+
+
 function App() {
   return (
     <Router>
