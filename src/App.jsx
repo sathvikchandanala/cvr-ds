@@ -14,6 +14,8 @@ import JournalsPage from "./pages/JournalsPage";
 import BookChapter from "./pages/BookChapter";
 import Contact from "./pages/Contact";
 import AcademicCalendar from "./pages/AcademicCalendar";
+import Syllabus from "./pages/Syllabus";
+import TimeTables from "./pages/TimeTables";
 import LibraryPage from "./pages/Library";
 import EResources from "./pages/Eresources";
 import Classroom from "./pages/Classroom";
@@ -22,11 +24,6 @@ import Gallery from "./pages/Gallary";
 import Placement from "./pages/Placements";
 import Magazine from "./pages/Magazine";
 import Newsletter from "./pages/Newsletter";
-
-import Syllabus from "./pages/Syllabus";
-import TimeTables from "./pages/TimeTables";
-
-
 
 function App() {
   return (
@@ -39,6 +36,8 @@ function App() {
         <Route path="/Nonteaching" element={<NonTeaching />} />
         <Route path="/academics/objectives" element={<Objectives />} />
         <Route path="/academics/calendar" element={<AcademicCalendar />} />
+        <Route path="/academics/syllabus" element={<Syllabus />} />
+        <Route path="/academics/timetables" element={<TimeTables />} />
         <Route path="/infrastructure/labs" element={<DepartmentLaboratories />} />
         <Route path="/infrastructure/library" element={<LibraryPage />} />
         <Route path="/student-corner/eresources" element={<EResources />} />
