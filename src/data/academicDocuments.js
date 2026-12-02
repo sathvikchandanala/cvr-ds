@@ -17,12 +17,12 @@ export const syllabusByYear = [
     documents: [
       {
         title: "II Year Syllabus – R25",
-        subtitle: "2026–27",
+        subtitle: "Academic year 2026–27",
         file: "CSE-DS-II-Year-R25-2026-27.pdf",
       },
       {
         title: "II Year Syllabus – R22",
-        subtitle: "2023–24",
+        subtitle: "Academic year 2023–24",
         file: "CSE-DS-II-Year-R22-2023-24.pdf",
       },
       {
@@ -37,10 +37,12 @@ export const syllabusByYear = [
     documents: [
       {
         title: "III & IV Year Syllabus – R22",
+        subtitle: "Combined syllabus document",
         file: "CSE-DS-III-IV-Year-R22.pdf",
       },
       {
         title: "III & IV Year Syllabus – R18",
+        subtitle: "Combined syllabus document",
         file: "CSE-DS-III-IV-Year-R18.pdf",
       },
     ],
@@ -51,66 +53,22 @@ export const syllabusByYear = [
     documents: [
       {
         title: "III & IV Year Syllabus – R22",
+        subtitle: "Combined syllabus document",
         file: "CSE-DS-III-IV-Year-R22.pdf",
       },
       {
         title: "III & IV Year Syllabus – R18",
+        subtitle: "Combined syllabus document",
         file: "CSE-DS-III-IV-Year-R18.pdf",
       },
     ],
   },
 ];
 
-
-export const timetableByYear = [
-  {
-    title: "I Year",
-    documents: [
-      {
-        title: "I Year Timetable",
-        file: "CSE-DS-I-Year-Timetable.pdf",
-      },
-    ],
-  },
-  {
-    title: "II Year",
-    documents: [
-      {
-        title: "II Year Timetable",
-        file: "CSE-DS-II-Year-Timetable.pdf",
-      },
-    ],
-  },
-  {
-    title: "III Year",
-    documents: [
-      {
-        title: "III Year Timetable",
-        file: "CSE-DS-III-Year-Timetable.pdf",
-      },
-    ],
-  },
-  {
-    title: "IV Year",
-    documents: [
-      {
-        title: "IV Year Timetable",
-        file: "CSE-DS-IV-Year-Timetable.pdf",
-      },
-    ],
-  },
-];
-
-
-
-
-/*
+// Add timetable PDFs to public/pdfs and list them here when available.
 export const timetableByYear = [
   { id: "first-year", title: "B.Tech I Year", documents: [] },
   { id: "second-year", title: "B.Tech II Year", documents: [] },
   { id: "third-year", title: "B.Tech III Year", documents: [] },
   { id: "fourth-year", title: "B.Tech IV Year", documents: [] },
 ];
-
-*/
-
