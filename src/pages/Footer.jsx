@@ -12,6 +12,13 @@ const Footer = () => {
             <ul className="space-y-1">
               <li><Link to="/academics/objectives" className="hover:text-blue-600">Objectives</Link></li>
               <li><Link to="/academics/calendar" className="hover:text-blue-600">Academic Calendar</Link></li>
+<li>
+  <Link to="/academics/syllabus">Syllabus Books</Link>
+</li>
+<li>
+  <Link to="/academics/timetables">Time Tables</Link>
+</li>
+
             </ul>
           </div>
 
