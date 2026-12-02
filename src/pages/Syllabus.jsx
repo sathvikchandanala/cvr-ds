@@ -1,6 +1,6 @@
 import React from "react";
 import YearWiseAcademicDocuments from "../components/academics/YearWiseAcademicDocuments";
-import { syllabusByYear } from "../data/academicDocuments";
+import { syllabusByYear } from "../data/academicDocuments.js";
 
 export default function Syllabus() {
   return (
