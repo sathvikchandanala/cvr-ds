@@ -78,7 +78,7 @@ export const timetableByYear = [
 
 export const timetableByYear = [
   {
-    title: "I Year",
+    title: "B.TECH I Year",
     documents: [
       {
         title: "I Year Timetable",
@@ -87,7 +87,7 @@ export const timetableByYear = [
     ],
   },
   {
-    title: "II Year",
+    title: "B.TECH II Year",
     documents: [
       {
         title: "II Year Timetable",
@@ -96,7 +96,7 @@ export const timetableByYear = [
     ],
   },
   {
-    title: "III Year",
+    title: "B.TECH III Year",
     documents: [
       {
         title: "III Year Timetable",
@@ -105,7 +105,7 @@ export const timetableByYear = [
     ],
   },
   {
-    title: "IV Year",
+    title: "B.TECH IV Year",
     documents: [
       {
         title: "IV Year Timetable",
