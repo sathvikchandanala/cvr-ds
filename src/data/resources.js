@@ -48,14 +48,14 @@ export default resources;
 
 
 const emptyResources = {
-  notes: [],
+ // notes: [],
   ppt: [],
-  lab: [],
-  videos: [],
-  books: [],
-  papers: [],
-  syllabus: [],
-  assignments: [],
+  //lab: [],
+  //videos: [],
+  //books: [],
+  //papers: [],
+  //syllabus: [],
+  //assignments: [],
 };
 
 const resources = [
@@ -202,7 +202,7 @@ const resources = [
         code: "WT",
         name: "Web Technologies",
         icon: "🌍",
-        faculty: "Faculty Name",
+        faculty: "M Yaseen Pasha",
         resources: { 
  ppt: [{ title: "Web Technologies PPT", file: "https://drive.google.com/drive/folders/1NhX6rRhLTznkk4ox_yQi5f1PVTYnGMuz?usp=sharing" }],
         
@@ -214,7 +214,7 @@ const resources = [
         code: "CN",
         name: "Computer Networks",
         icon: "🛠️",
-        faculty: "Faculty Name",
+        faculty: "Dr Shaik JanBasha",
         resources: { 
 ppt: [{ title: "Computer Networks PPT", file: "https://drive.google.com/drive/folders/1ZlqMzxxGaCfOk4wchUzRl18pyO7C45sS?usp=sharing" }],
          
@@ -227,7 +227,7 @@ ppt: [{ title: "Computer Networks PPT", file: "https://drive.google.com/drive/fo
         code: "ATCD",
         name: "Automata Theory and Compiler Design",
         icon: "🛠️",
-        faculty: "Faculty Name",
+        faculty: "Dr Afreen Fatima",
         resources: { 
  ppt: [{ title: "Compiler Design PPT", file: "https://drive.google.com/drive/folders/1ksssWfepx328_EjIcuEtFcYmst1z5Exe?usp=sharing" }],
         
