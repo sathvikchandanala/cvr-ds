@@ -93,7 +93,7 @@ const resources = [
         code: "DS",
         name: "Data Structures through C",
         icon: "📊",
-        faculty: "Faculty Name",
+        faculty: "",
         resources: { ...emptyResources },
       },
       {
@@ -101,7 +101,7 @@ const resources = [
         code: "PFC",
         name: "Python for Computing",
         icon: "☕",
-        faculty: "Faculty Name",
+        faculty: "",
         resources: { ...emptyResources },
       },
       ],
@@ -117,7 +117,7 @@ const resources = [
         code: "DBMS",
         name: "Database Management Systems",
         icon: "🗄️",
-        faculty: "Faculty Name",
+        faculty: "",
         resources: { ...emptyResources },
       },
       {
@@ -125,7 +125,7 @@ const resources = [
         code: "Java",
         name: "Java Programming",
         icon: "☕",
-        faculty: "Faculty Name",
+        faculty: "",
         resources: { ...emptyResources },
       },
 
@@ -134,7 +134,7 @@ const resources = [
         code: "COA",
         name: "Computer Organization and Architecture",
         icon: "📈",
-        faculty: "Faculty Name",
+        faculty: "",
         resources: { ...emptyResources },
       },
 
@@ -143,7 +143,7 @@ const resources = [
         code: "SE",
         name: "Software Engineering",
         icon: "🌐",
-        faculty: "Faculty Name",
+        faculty: "",
         resources: { ...emptyResources },
       },
 
@@ -162,7 +162,7 @@ const resources = [
         code: "DAA",
         name: "Design and Analysis of Algorithms",
         icon: "📈",
-        faculty: "Faculty Name",
+        faculty: "",
         resources: { ...emptyResources },
       },
 
@@ -171,7 +171,7 @@ const resources = [
         code: "ADSJ",
         name: "Advanced Data Structures through Java",
         icon: "📈",
-        faculty: "Faculty Name",
+        faculty: "",
         resources: { ...emptyResources },
       },
 
@@ -181,7 +181,7 @@ const resources = [
         code: "OS",
         name: "Operating Systems",
         icon: "📈",
-        faculty: "Faculty Name",
+        faculty: "",
         resources: { ...emptyResources },
       },
 
@@ -240,7 +240,7 @@ ppt: [{ title: "Computer Networks PPT", file: "https://drive.google.com/drive/fo
         code: "IDA",
         name: "Introduction to Data Analysis",
         icon: "🛠️",
-        faculty: "Faculty Name",
+        faculty: "",
         resources: { ...emptyResources },
       },
 
@@ -259,7 +259,7 @@ ppt: [{ title: "Computer Networks PPT", file: "https://drive.google.com/drive/fo
         code: "PA",
         name: "Predictive Analytics",
         icon: "🤖",
-        faculty: "Faculty Name",
+        faculty: "",
         resources: { ...emptyResources },
       },
       {
@@ -267,7 +267,7 @@ ppt: [{ title: "Computer Networks PPT", file: "https://drive.google.com/drive/fo
         code: "ML",
         name: "Machine Learning",
         icon: "🧠",
-        faculty: "Faculty Name",
+        faculty: "",
         resources: { ...emptyResources },
       },
 
@@ -276,7 +276,7 @@ ppt: [{ title: "Computer Networks PPT", file: "https://drive.google.com/drive/fo
         code: "BDA",
         name: "Big Data Analytics",
         icon: "🧠",
-        faculty: "Faculty Name",
+        faculty: "",
         resources: { ...emptyResources },
       },
 
@@ -286,7 +286,7 @@ ppt: [{ title: "Computer Networks PPT", file: "https://drive.google.com/drive/fo
         code: "FCC",
         name: "Fundamentals of Cloud Computing",
         icon: "🧠",
-        faculty: "Faculty Name",
+        faculty: "",
         resources: { ...emptyResources },
       },
 
@@ -309,7 +309,7 @@ ppt: [{ title: "Computer Networks PPT", file: "https://drive.google.com/drive/fo
         code: "WASMA",
         name: "Web and Social Media Analytics",
         icon: "🧠",
-        faculty: "Faculty Name",
+        faculty: "",
         resources: { ...emptyResources },
       },
       {
@@ -317,7 +317,7 @@ ppt: [{ title: "Computer Networks PPT", file: "https://drive.google.com/drive/fo
         code: "IDL",
         name: "Introduction to Deep Learning",
         icon: "📊",
-        faculty: "Faculty Name",
+        faculty: "",
         resources: { ...emptyResources },
       },
 
@@ -326,7 +326,7 @@ ppt: [{ title: "Computer Networks PPT", file: "https://drive.google.com/drive/fo
         code: "NSDB",
         name: "NoSQL Databases",
         icon: "🧠",
-        faculty: "Faculty Name",
+        faculty: "",
         resources: { ...emptyResources },
       },
 
@@ -352,20 +352,51 @@ ppt: [{ title: "Computer Networks PPT", file: "https://drive.google.com/drive/fo
       {
         id: 801,
         code: "PROJECT",
-        name: "Major Project",
+        name: "Major Project Stage-II",
         icon: "🚀",
-        faculty: "Faculty Name",
+        faculty: "",
         resources: { ...emptyResources },
       },
       {
         id: 802,
-        code: "INTERNSHIP",
-        name: "Internship",
+        code: "PE",
+        name: "DESIGN PATTERN",
         icon: "🏢",
-        faculty: "Faculty Name",
+        faculty: "",
         resources: { ...emptyResources },
       },
-    ],
+ 
+     {
+        id: 803,
+        code: "SNA",
+        name: "SOCIAL NETWORK ANALYSIS",
+        icon: "🏢",
+        faculty: "",
+        resources: { ...emptyResources },
+      },
+ 
+
+     {
+        id: 804,
+        code: "IRS",
+        name: "INFORMATION RETREIVAL SYSTEM",
+        icon: "🏢",
+        faculty: "",
+        resources: { ...emptyResources },
+      },
+
+
+
+
+
+
+
+
+
+
+
+
+   ],
   },
 ];
 
