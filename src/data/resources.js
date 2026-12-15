@@ -127,16 +127,26 @@ const resources = [
         name: "Database Management Systems",
         icon: "🗄️",
         faculty: "",
-        resources: { ...emptyResources },
+               resources: { 
+ppt: [{ title: "DBMS PPT", file: "https://drive.google.com/drive/folders/1maED30xx74ZLDh0LznczTc2GEPIu9X_9?usp=sharing" }],
+         
+
+ },
       },
-      {
+
+{
         id: 302,
         code: "Java",
         name: "Java Programming",
         icon: "☕",
         faculty: "",
-        resources: { ...emptyResources },
+         resources: { 
+ppt: [{ title: "Java PPT", file: "https://drive.google.com/drive/folders/1maED30xx74ZLDh0LznczTc2GEPIu9X_9?usp=sharing" }],
+         
+
+ },
       },
+
 
 {
         id: 303,
@@ -144,8 +154,13 @@ const resources = [
         name: "Computer Organization and Architecture",
         icon: "📈",
         faculty: "",
-        resources: { ...emptyResources },
+         resources: { 
+ppt: [{ title: "COA PPT", file: "https://drive.google.com/drive/folders/1maED30xx74ZLDh0LznczTc2GEPIu9X_9?usp=sharing" }],
+         
+
+ },
       },
+
 
       {
         id: 304,
@@ -153,8 +168,13 @@ const resources = [
         name: "Software Engineering",
         icon: "🌐",
         faculty: "",
-        resources: { ...emptyResources },
+           resources: { 
+ppt: [{ title: "SE PPT", file: "https://drive.google.com/drive/folders/1maED30xx74ZLDh0LznczTc2GEPIu9X_9?usp=sharing" }],
+         
+
+ },
       },
+
 
 
 
@@ -172,8 +192,13 @@ const resources = [
         name: "Design and Analysis of Algorithms",
         icon: "📈",
         faculty: "",
-        resources: { ...emptyResources },
+         resources: { 
+ppt: [{ title: "DAA PPT", file: "https://drive.google.com/drive/folders/1maED30xx74ZLDh0LznczTc2GEPIu9X_9?usp=sharing" }],
+         
+
+ },
       },
+
 
 {
         id: 403,
