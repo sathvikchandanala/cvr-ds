@@ -70,24 +70,24 @@ const resources = [
         name: "Problem Solving Through C",
         icon: "💻",
         faculty: "",
-        resources: { ...emptyResources },
+         resources: { 
+ppt: [{ title: "PPS PPT", file: "https://drive.google.com/drive/folders/1Hiju2UA2xAueEZ_CnGzxP9o-zGyn7Al3?usp=sharing" }],
+         
 
-  
-
-
+ },
       },
-      {
+
+     {
         id: 102,
         code: "ESWI",
         name: "Essentials of System and Web Interfacing",
         icon: "📘",
         faculty: "",
-        resources: { ...emptyResources },
+      resources: { 
+ppt: [{ title: "ESWI PPT", file: "https://drive.google.com/drive/folders/1Hiju2UA2xAueEZ_CnGzxP9o-zGyn7Al3?usp=sharing" }],
+         
 
-  
-
-
-
+ },
       },
     ],
   },
@@ -103,17 +103,25 @@ const resources = [
         name: "Data Structures through C",
         icon: "📊",
         faculty: "",
-        resources: { ...emptyResources },
-      },
-      {
+   resources: { 
+ppt: [{ title: "DST C PPT", file: "https://drive.google.com/drive/folders/1Hiju2UA2xAueEZ_CnGzxP9o-zGyn7Al3?usp=sharing" }],
+         
+
+ },
+
+      },   {
         id: 202,
         code: "PFC",
         name: "Python for Computing",
         icon: "☕",
         faculty: "",
-        resources: { ...emptyResources },
-      },
-      ],
+   resources: { 
+ppt: [{ title: "PFC PPT", file: "https://drive.google.com/drive/folders/1Hiju2UA2xAueEZ_CnGzxP9o-zGyn7Al3?usp=sharing" }],
+         
+
+ },
+
+      },   ],
   },
 
   {
