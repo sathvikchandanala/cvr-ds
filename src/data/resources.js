@@ -241,7 +241,10 @@ ppt: [{ title: "Computer Networks PPT", file: "https://drive.google.com/drive/fo
         name: "Introduction to Data Analysis",
         icon: "🛠️",
         faculty: "",
-        resources: { ...emptyResources },
+        resources: {  
+ppt: [{ title: "IDA PPT", file: "https://drive.google.com/drive/folders/16OxhDK_VN5w3k4DfbFXR46-pBXQAwj5p?usp=sharing" }],
+         
+ },
       },
 
 
