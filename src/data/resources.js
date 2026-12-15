@@ -71,6 +71,12 @@ const resources = [
         icon: "💻",
         faculty: "",
         resources: { ...emptyResources },
+
+  ppt: [{ title: "First Year Resources", file: "https://drive.google.com/drive/folders/1Hiju2UA2xAueEZ_CnGzxP9o-zGyn7Al3?usp=sharing" }],
+        },
+
+
+
       },
       {
         id: 102,
@@ -79,6 +85,13 @@ const resources = [
         icon: "📘",
         faculty: "",
         resources: { ...emptyResources },
+
+  ppt: [{ title: "First Year Resources", file: "https://drive.google.com/drive/folders/1Hiju2UA2xAueEZ_CnGzxP9o-zGyn7Al3?usp=sharing" }],
+        },
+
+
+
+
       },
     ],
   },
