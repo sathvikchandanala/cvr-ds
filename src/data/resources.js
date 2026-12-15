@@ -409,9 +409,13 @@ ppt: [{ title: "IDA PPT", file: "https://drive.google.com/drive/folders/16OxhDK_
         name: "DESIGN PATTERN",
         icon: "🏢",
         faculty: "",
-        resources: { ...emptyResources },
+        resources: { 
+ ppt: [{ title: "DESIGN PATTERN PPT", file: "https://drive.google.com/drive/folders/1IR0ItGf9d6ehwMDVur7XzZMvP-1t7v9q?usp=drive_link" }],
+        
+},
       },
- 
+
+
      {
         id: 803,
         code: "SNA",
