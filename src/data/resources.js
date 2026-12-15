@@ -293,7 +293,7 @@ ppt: [{ title: "Computer Networks PPT", file: "https://drive.google.com/drive/fo
         icon: "🛠️",
         faculty: "",
         resources: {  
-ppt: [{ title: "IDA PPT", file: "https://drive.google.com/drive/folders/16OxhDK_VN5w3k4DfbFXR46-pBXQAwj5p?usp=sharing" }],
+ppt: [{ title: "IDA PPT", file: "https://drive.google.com/drive/folders/1Ei6Kyw13V96yPqkOFQoz0OxAruDpzCBg?usp=drive_link" }],
          
  },
       },
