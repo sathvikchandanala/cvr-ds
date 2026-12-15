@@ -72,9 +72,7 @@ const resources = [
         faculty: "",
         resources: { ...emptyResources },
 
-  ppt: [{ title: "First Year Resources", file: "https://drive.google.com/drive/folders/1Hiju2UA2xAueEZ_CnGzxP9o-zGyn7Al3?usp=sharing" }],
-        },
-
+  
 
 
       },
@@ -86,9 +84,7 @@ const resources = [
         faculty: "",
         resources: { ...emptyResources },
 
-  ppt: [{ title: "First Year Resources", file: "https://drive.google.com/drive/folders/1Hiju2UA2xAueEZ_CnGzxP9o-zGyn7Al3?usp=sharing" }],
-        },
-
+  
 
 
 
@@ -185,8 +181,13 @@ const resources = [
         name: "Advanced Data Structures through Java",
         icon: "📈",
         faculty: "",
-        resources: { ...emptyResources },
+         resources: { 
+ppt: [{ title: "ADSJ PPT", file: "https://drive.google.com/drive/folders/1maED30xx74ZLDh0LznczTc2GEPIu9X_9?usp=sharing" }],
+         
+
+ },
       },
+
 
 
 {
@@ -195,7 +196,11 @@ const resources = [
         name: "Operating Systems",
         icon: "📈",
         faculty: "",
-        resources: { ...emptyResources },
+        resources: { 
+ppt: [{ title: "OS PPT", file: "https://drive.google.com/drive/folders/1maED30xx74ZLDh0LznczTc2GEPIu9X_9?usp=sharing" }],
+         
+
+ },
       },
 
 
