@@ -631,7 +631,7 @@ export default function Teaching() {
             custom={1}
           >
             Explore our experienced and dedicated teaching faculty who guide students
-            in Computer Science & Data Science.
+            in Computer Science Engineering(Data Science).
           </motion.p>
         </section>
 
