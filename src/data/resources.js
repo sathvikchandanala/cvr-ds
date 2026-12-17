@@ -438,9 +438,11 @@ ppt: [{ title: "IDA PPT", file: "https://drive.google.com/drive/folders/1Ei6Kyw1
         name: "SOCIAL NETWORK ANALYSIS",
         icon: "🏢",
         faculty: "",
-        resources: { ...emptyResources },
+      resources: { 
+ ppt: [{ title: "SOCIAL NETWORK ANALYSIS PPT", file: "https://drive.google.com/drive/folders/1IR0ItGf9d6ehwMDVur7XzZMvP-1t7v9q?usp=drive_link" }],
+        
+},
       },
- 
 
      {
         id: 804,
