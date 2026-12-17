@@ -53,7 +53,7 @@ const emptyResources = {
   //lab: [],
   //videos: [],
   //books: [],
-  //papers: [],
+  papers: [],
   //syllabus: [],
   //assignments: [],
 };
@@ -257,6 +257,8 @@ ppt: [{ title: "OS PPT", file: "https://drive.google.com/drive/folders/1maED30xx
         resources: { 
  ppt: [{ title: "Web Technologies PPT", file: "https://drive.google.com/drive/folders/1NhX6rRhLTznkk4ox_yQi5f1PVTYnGMuz?usp=sharing" }],
         
+papers: [{ title: "Web Technologies Previous Papers", file: "https://drive.google.com/drive/folders/1nZcmw0X_Qi3JDUar8j8sy1buTTdduTww?usp=drive_link" }],
+
 
  },
       },
