@@ -365,7 +365,7 @@ ppt: [{ title: "IDA PPT", file: "https://drive.google.com/drive/folders/1Ei6Kyw1
         icon: "🧠",
         faculty: "",
  resources: { 
- ppt: [{ title: "Web and Social Media Analytics PPT", file: "https://drive.google.com/drive/u/1/folders/1i8ELEogD2lYn3qfKPNk6K-VFxVRTs6ML" }],
+ ppt: [{ title: "Web and Social Media Analytics PPT", file: "https://drive.google.com/drive/folders/1zaqUvAMqFmZPgJmQAMdEW1U-mSRhspAN?usp=drive_link" }],
         
 },
       },
