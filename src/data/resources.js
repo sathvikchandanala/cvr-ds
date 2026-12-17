@@ -253,7 +253,7 @@ ppt: [{ title: "OS PPT", file: "https://drive.google.com/drive/folders/1maED30xx
         code: "WT",
         name: "Web Technologies",
         icon: "🌍",
-        faculty: "M Yaseen Pasha",
+        faculty: "Mrs. S.Vineela Krishna and Mr.M Yaseen Pasha",
         resources: { 
  ppt: [{ title: "Web Technologies PPT", file: "https://drive.google.com/drive/folders/1NhX6rRhLTznkk4ox_yQi5f1PVTYnGMuz?usp=sharing" }],
         
