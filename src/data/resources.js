@@ -364,16 +364,21 @@ ppt: [{ title: "IDA PPT", file: "https://drive.google.com/drive/folders/1Ei6Kyw1
         name: "Web and Social Media Analytics",
         icon: "🧠",
         faculty: "",
-        resources: { ...emptyResources },
-      },
-      {
+ resources: { 
+ ppt: [{ title: "Web and Social Media Analytics PPT", file: "https://drive.google.com/drive/u/1/folders/1i8ELEogD2lYn3qfKPNk6K-VFxVRTs6ML" }],
+        
+},
+
+         {
         id: 702,
         code: "IDL",
         name: "Introduction to Deep Learning",
         icon: "📊",
         faculty: "",
-        resources: { ...emptyResources },
-      },
+ resources: { 
+ ppt: [{ title: "Introduction to Deep Learning PPT", file: "https://drive.google.com/drive/u/1/folders/1i8ELEogD2lYn3qfKPNk6K-VFxVRTs6ML" }],
+        
+},
 
 {
         id: 703,
