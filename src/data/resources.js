@@ -413,7 +413,7 @@ ppt: [{ title: "IDA PPT", file: "https://drive.google.com/drive/folders/1Ei6Kyw1
     semester: "IV-II",
     fullName: "Fourth Year - Second Semester",
     subjects: [
-      {
+    /*  {
         id: 801,
         code: "PROJECT",
         name: "Major Project Stage-II",
@@ -421,8 +421,8 @@ ppt: [{ title: "IDA PPT", file: "https://drive.google.com/drive/folders/1Ei6Kyw1
         faculty: "",
         resources: { ...emptyResources },
       },
-      {
-        id: 802,
+*/      {
+        id: 801,
         code: "PE",
         name: "DESIGN PATTERN",
         icon: "🏢",
@@ -435,7 +435,7 @@ ppt: [{ title: "IDA PPT", file: "https://drive.google.com/drive/folders/1Ei6Kyw1
 
 
      {
-        id: 803,
+        id: 802,
         code: "SNA",
         name: "SOCIAL NETWORK ANALYSIS",
         icon: "🏢",
@@ -447,7 +447,7 @@ ppt: [{ title: "IDA PPT", file: "https://drive.google.com/drive/folders/1Ei6Kyw1
       },
 
      {
-        id: 804,
+        id: 803,
         code: "IRS",
         name: "INFORMATION RETREIVAL SYSTEM",
         icon: "🏢",
