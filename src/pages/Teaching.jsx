@@ -345,9 +345,9 @@ const facultyData = [
         profileLink: "https://portal.vmedulife.com/institute/Faculty/viewDetails/Cvr-Telangana/37466",
       },
       {
-        name: "Mr. Erugu Krishna",
+        name: "Dr. Erugu Krishna",
         designation: "Sr.Assistant Professor",
-        qualification: "M.Tech(Ph.D)",
+        qualification: "M.Tech Ph.D",
         joined: "28.03.2024",
         nature: "Regular",
         specialization: "Cloud Computing",
