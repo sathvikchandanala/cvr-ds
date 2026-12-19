@@ -49,7 +49,7 @@ const facultyData = [
  {
         name: "Dr. LNC Prakash K",
         degree: "M.Tech., Ph.D.",
-        designation: "Associate Professor",
+        designation: "Professor",
         image: "/faculty/prakash.jpg",
       },
 
@@ -84,7 +84,7 @@ const facultyData = [
         designation: "Associate Professor",
         image: "/faculty/shaik_janbhasha.jpg",
       },
-      {
+   /*   {
         name: "Dr. Basavaraj Chunchure",
         degree: "M.Tech., Ph.D.",
         designation: "Associate Professor",
@@ -96,6 +96,8 @@ const facultyData = [
         designation: "Associate Professor",
         image: "/faculty/sreenu.jpg",
       },
+*/
+
     ],
   },
   {
@@ -162,6 +164,21 @@ const facultyData = [
         designation: "Sr. Assistant Professor",
         image: RanadheerKumarKS,
       },
+
+{
+        name: "Dr. Afreen Mohammed",
+        degree: "M.Tech.,Ph.D.",
+        designation: "Sr.Assistant Professor",
+        image: AfreenMohammed,
+      },
+
+{
+        name: "Dr. Krishna Erugu",
+        degree: "M.Tech.,Ph.D.",
+        designation: "Sr.Assistant Professor",
+        image: KrishnaErugu,
+      },
+
     ],
   },
   {
@@ -174,12 +191,7 @@ const facultyData = [
         designation: "Assistant Professor",
         image: LalithaS,
       },
-      {
-        name: "Mr. Krishna Erugu",
-        degree: "M.Tech., (Ph.D.)",
-        designation: "Assistant Professor",
-        image: KrishnaErugu,
-      },
+      
       {
         name: "Mr. Balakrishna Reddy S",
         degree: "M.Tech., (Ph.D.)",
@@ -240,12 +252,7 @@ const facultyData = [
         designation: "Assistant Professor",
         image: Yaseen_pasha,
       },
-      {
-        name: "Ms. Afreen Mohammed",
-        degree: "M.Tech., (Ph.D.)",
-        designation: "Assistant Professor",
-        image: AfreenMohammed,
-      },
+      
     ],
   },
   {
