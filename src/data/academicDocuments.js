@@ -91,7 +91,7 @@ export const timetableByYear = [
     documents: [
       {
         title: "II Year Timetable",
-        file: "CSE-DS-II-Year-Timetable.pdf",
+        file: "II CSD TT.pdf",
       },
     ],
   },
