@@ -226,14 +226,14 @@ const facultyData = [
         image: AfreenMohammed
       },
       {
-        name: "Mr. Erugu Krishna",
-        degree: "M.Tech., (Ph.D).",
+        name: "Dr. Erugu Krishna",
+        degree: "M.Tech.,Ph.D.",
         designation: "Sr.Assistant Professor",
         image: KrishnaErugu
       },
       {
-        name: "Mrs. V.Swathi",
-        degree: "M.Tech., (Ph.D).",
+        name: "Dr. V.Swathi",
+        degree: "M.Tech.,Ph.D.",
         designation: "Sr.Assistant Professor",
         image: swathi
       },
