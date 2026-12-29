@@ -568,6 +568,17 @@ const facultyData = [
         profileLink: "https://portal.vmedulife.com/institute/Faculty/viewDetails/Cvr-Telangana/62771",
       },
 
+{
+        name: "	Dr S Bhagath Kumar",
+        designation: "Assistant Professor",
+        qualification: "M.Tech,PhD",
+        joined: "23.06.2026 ",
+        nature: "Regular",
+        specialization: "Data Sciences",
+        email: "bhagath.s@cvr.ac.in",
+        image: soma,
+        //profileLink: "https://portal.vmedulife.com/institute/Faculty/viewDetails/Cvr-Telangana/62771",
+      },
 
 
     ],
