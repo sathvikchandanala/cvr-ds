@@ -56,6 +56,7 @@ import sreevani from "../assets/sreevani.jpeg";
 import Spoorthi from "../assets/Spoorthi.png";
 import shafi from "../assets/shafi.jpg";
 
+import soma from "../assets/soma.jpg";
 
 
 // Fallback: some faculty images are not present — leave image: null for those so placeholder will be used.
