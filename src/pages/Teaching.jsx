@@ -56,7 +56,7 @@ import sreevani from "../assets/sreevani.jpeg";
 import Spoorthi from "../assets/Spoorthi.png";
 import shafi from "../assets/shafi.jpg";
 
-import soma from "../assets/soma.jpg";
+//import soma from "../assets/soma.jpg";
 
 
 // Fallback: some faculty images are not present — leave image: null for those so placeholder will be used.
@@ -569,7 +569,7 @@ const facultyData = [
         profileLink: "https://portal.vmedulife.com/institute/Faculty/viewDetails/Cvr-Telangana/62771",
       },
 
-{
+/*{
         name: "	Dr S Bhagath Kumar",
         designation: "Assistant Professor",
         qualification: "M.Tech,PhD",
@@ -580,7 +580,7 @@ const facultyData = [
         image: soma,
         //profileLink: "https://portal.vmedulife.com/institute/Faculty/viewDetails/Cvr-Telangana/62771",
       },
-
+*/
 
     ],
   },
