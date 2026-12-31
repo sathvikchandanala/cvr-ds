@@ -15,7 +15,7 @@ const stats = [
   { title: "Professors", count: 3 },
   { title: "Associate Professors", count: 5 },
   { title: "Sr. Assistant Professors", count: 15 },
-  { title: "Assistant Professors", count: 16 },
+  { title: "Assistant Professors", count: 17 },
   { title: "Programmers & Admin", count: 6 },
 ];
 
