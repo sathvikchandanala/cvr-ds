@@ -570,7 +570,7 @@ const facultyData = [
       },
 
 {
-        name: "	Dr S Bhagath Kumar",
+        name: "	Dr S Bhagath Kumar Soma",
         designation: "Assistant Professor",
         qualification: "M.Tech,Ph.D Mathematics",
         joined: "22.09.2025 ",
