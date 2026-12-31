@@ -49,7 +49,7 @@ import vijay from "../assets/vijay.jpg";
 import Spoorthi from "../assets/Spoorthi.png";
 import shafi from "../assets/shafi.jpg";
 
-
+import soma from "../assets/BhagathkumarSoma.jpeg";
 
 
 import { ArrowUp } from "lucide-react";
@@ -358,6 +358,14 @@ const facultyData = [
         
       },
 
+{
+        name: "Dr Bhagath kumar Soma",
+	degree: "M.Tech, (Ph.D Mathematics)",
+        designation: "Assistant Professor",
+                
+	image: soma,
+        
+      },
 
 
 
