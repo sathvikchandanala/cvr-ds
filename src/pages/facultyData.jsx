@@ -29,6 +29,9 @@ import HariShankarP from "../assets/Hari-ShankarP.jpg";
 import BalakrishnaReddyS from "../assets/Balakrishna-ReddyS.jpg";
 import AhmedShahebaaz from "../assets/AhmedShahebaaz.jpg";
 
+import soma from "../assets/BhagathkumarSoma.jpeg";
+
+
 const facultyData = [
   {
     title: "Professors",
@@ -253,6 +256,15 @@ const facultyData = [
         image: Yaseen_pasha,
       },
       
+      {
+        name: "Dr. Bhagath kumar Soma ",
+        degree: "M.Tech, (Ph.D Mathematics)",
+        designation: "Assistant Professor",
+        image: soma,
+      },
+
+
+
     ],
   },
   {
